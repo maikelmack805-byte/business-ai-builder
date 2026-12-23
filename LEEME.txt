@@ -1,0 +1,14 @@
+BUSINESS AI BUILDER — prototipo 0.1
+
+Contenido:
+- index.html: aplicación inicial
+- manifest.json: configuración instalable
+- sw.js: soporte básico offline
+
+Para probar:
+1. Sube los tres archivos a un repositorio GitHub.
+2. Activa GitHub Pages desde Settings > Pages > Deploy from a branch > main > /(root).
+3. Abre la dirección publicada en Chrome Android.
+4. Menú ⋮ > Añadir a pantalla de inicio / Instalar aplicación.
+
+Nota: esta versión es un prototipo local. No incluye todavía conexión a un modelo de IA ni publicación en Google Play. Los proyectos se guardan en el almacenamiento local del navegador del dispositivo.
